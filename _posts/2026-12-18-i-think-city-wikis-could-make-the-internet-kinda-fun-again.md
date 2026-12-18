@@ -6,8 +6,11 @@ excerpt_separator: <!--excerpt-->
 ---
 Hear me out. What if there was something kinda like Wikipedia, but for *all the little things in \[New York City\]?*
 
-<div class="image-right"><div class="float-right text-center"><a href="/images/posts/city-wikis-dumpster-diving.webp"><img src="/images/posts/city-wikis-dumpster-diving.webp" alt="DavisWiki’s Dumpster Diving page" width="490" /></a></div><p markdown="span">You might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to tell you about the **greatest city wiki of all time**.</p></div>
+You might be wondering what the heck would go on a “city wiki” that isn’t just on Wikipedia already. This is an extremely good question, and to answer it, I need to tell you about the **greatest city wiki of all time**.
 <!--excerpt-->
+
+[![DavisWiki’s Dumpster Diving page](/images/posts/city-wikis-dumpster-diving.webp){:width="440"}](/images/posts/city-wikis-dumpster-diving.webp)
+{: .float-right .text-center}
 
 Davis, California! Quirky college town, like 90,000 people. [DavisWiki](https://web.archive.org/web/20080725131135/http://www.daviswiki.org/) was [started by some UC Davis undergrads in 2004](https://web.archive.org/web/20081202181915/http://daviswiki.org/wiki_history), and over the next few years it became (imo) the most wildly successful experiment in online collaboration, ever. At its peak, about 70% of the city’s population visited the site regularly, and like 25,000 Davis residents (a quarter of the population!!) contributed something to the wiki.
 
