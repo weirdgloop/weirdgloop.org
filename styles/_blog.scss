@@ -21,6 +21,19 @@
   max-width: 100%;
 }
 
+@media (min-width: 768px) {
+  .blog-content .float-right {
+    max-width: 55%;
+  }
+}
+
+@media (max-width: 767px) {
+  .image-right {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
+
 .post-col p {
   color: $muted;
   font-size: .75em;

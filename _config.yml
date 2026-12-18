@@ -45,6 +45,8 @@ sass:
 
 # Build settings
 markdown: kramdown
+kramdown:
+  footnote_link_text: "[%s]"
 gems:
   - jekyll-feed
   - jekyll-seo-tag
