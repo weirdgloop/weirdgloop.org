@@ -36,7 +36,7 @@ Am I crazy for thinking this could kinda pop off somewhere like New York City? O
 I said earlier that \~25% of the people in Davis contributed something to the wiki. I’m not sure if that seems like a lot or a little to you, so here are two comparison points:
 
 - Wikipedia’s gotten edits from \~60 million people (wow!) against somewhere around \~3 billion readers. 2% participation rate
-- I’ve spent the last \~10 years experimenting with UI design and project design[^experiments] to [nerdsnipe](https://xkcd.com/356/) RuneScape players into editing the wiki. It’s the most popular English-language wiki other than Wikipedia (somehow this is actually true), and we’re still at only \~600,000 editors (see also [Auguste’s face](https://www.reddit.com/r/2007scape/comments/1xzk3br/every_edit_ever_made_to_the_osrs_wiki_oc/)) out of \~20 million RuneScape players. 3% participation rate, and that’s unusually high for video game wikis
+- I’ve spent the last \~10 years experimenting with UI design and project design[^experiments] to [nerdsnipe](https://xkcd.com/356/) RuneScape players into editing the wiki. Despite being the most popular English-language wiki other than Wikipedia (somehow this is actually true), we’re still at only [\~600,000 editors](https://www.reddit.com/r/2007scape/comments/1xzk3br/every_edit_ever_made_to_the_osrs_wiki_oc/) out of \~20 million RuneScape players. 3% participation rate, and that’s unusually high for video game wikis
 
 So the 25% participation rate in editing DavisWiki(!) is literally an order of magnitude higher than anything else I can compare it to[^comparisons]. WTF was Davis doing so well?
 
@@ -101,6 +101,8 @@ So! I’m going to spend all of 2027 (and maybe longer) working with anyone and 
 If you think city wikis sound cool, or if you have something useful to add to the mix (or if you have an idea for a cute article that seems like it belongs on a city wiki), [come talk to me](/contact/)! I made [a little Discord server](https://discord.gg/mMvR5zSBJK) to organize people. Come say hi (even if you’re not New York-y at all! If people want to do this in other places, I would love to help). If you do any sort of work around digital public spaces, there are still some very interesting design problems to solve.[^neighborhoods]
 
 I don’t want to pretend this is obviously easy or certain to work! The internet in 2026 is unimaginably different from the environment that allowed DavisWiki to thrive in 2004, and there’s legitimate reasons city wikis didn’t take over the world before. But I also think there’s something about today’s internet that makes this *more* likely to work than 20 years ago. There’s a growing consensus that the infinite scrolling/algorithmic/global/AI-written internet kinda sucks.[^internet-friends] **Everyone seems to want an internet that is cozy, local, weird and human**. Can we turn that into something useful?
+
+---
 
 [^fun-facts]: i still post [weird fun facts about RuneScape](https://oldschool.runescape.wiki/w/RuneScape:Wiki_Fun_Facts) every day of December! they are unusually fun
 [^experiments]: we’re running some [experiments](https://oldschool.runescape.wiki/w/Forum:A/B_testing_simpler_edit_button_for_logged_out_users) right now to make it easier for people to make their first edit! if you’re an academic in this sort of area and want some interesting experimental datasets, [come talk to me](/contact/)
