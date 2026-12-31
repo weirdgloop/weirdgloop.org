@@ -59,4 +59,5 @@ exclude:
 include:
   - ads.txt
 plugins:
+  - jekyll-feed
   - jekyll-target-blank
